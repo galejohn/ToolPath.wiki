@@ -26,6 +26,10 @@ Anna has provided 2 bitmap images that we can use to figure out workflows for ma
 First, let's try one of the free web-based vectorization tools:
 [Autotracer.org](https://www.autotracer.org/)
 
+![](https://github.com/galejohn/ToolPath/blob/master/IMG_7136.svg)
+
+
+
 
 
 
