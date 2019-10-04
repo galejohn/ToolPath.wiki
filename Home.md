@@ -28,6 +28,10 @@ First, let's try one of the free web-based vectorization tools:
 
 ![](https://github.com/galejohn/ToolPath/blob/master/IMG_7136.svg)
 
+![](https://github.com/galejohn/ToolPath/blob/master/IMG_7137.svg)
+
+Because the original bitmap images have shades of grey, they are going to need some pre-processing so that the vectorization will be able to make clean silhouettes. We need to convert them so that each pixel is either pure black or pure white. 
+
 
 
 
