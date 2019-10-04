@@ -1,10 +1,13 @@
 Welcome to the ToolPath wiki!
 
-We have art projects! We may want to use paintings, images, drawings, sculptures, fancy fonts or found art to make plywood cutouts on the 4'x4' CNC router, or sheet metal cutouts on the 4'x4' plasma torch, or plastic on a 3D printer. 
+We have art projects! We want to use images, fancy fonts, and found art to make: 
+* plywood cutouts on the 4'x4' CNC router
+* sheet metal cutouts on the 4'x4' plasma torch
+* stencils and lithophanes on a 3D printer 
 
-So... we need to have some ways to convert raster (also called 'bitmap') images into a vector format. 
+So... first we need to convert bitmap images into vector format files. 
 
-[Wikipedia - Image Tracing](https://en.wikipedia.org/wiki/Image_tracing) is an explanation of what that means.
+[Wikipedia - Image Tracing](https://en.wikipedia.org/wiki/Image_tracing) describes what that means.
 
 There are many ways to do this:
 
@@ -12,7 +15,13 @@ There are many ways to do this:
 
 * [Adobe Illustrator](https://www.adobe.com/products/illustrator.html) 
 
-* Free web-based converters
+* Free web-based 'vectorization' converters
+
+Anna has provided 2 bitmap images that we can use to figure out workflows for making the 'toolpath' files that the machines use to cut out or print the objects.
+
+
+
+
 
 
 
