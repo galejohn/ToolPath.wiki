@@ -19,6 +19,10 @@ There are many ways to do this:
 
 Anna has provided 2 bitmap images that we can use to figure out workflows for making the 'toolpath' files that the machines use to cut out or print the objects.
 
+![](https://github.com/galejohn/ToolPath/blob/master/IMG_7136.JPG)
+
+
+
 
 First, let's try one of the free web-based vectorization tools:
 [Autotracer.org](https://www.autotracer.org/)
