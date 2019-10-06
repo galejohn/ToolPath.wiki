@@ -4,6 +4,7 @@ We have art projects! We want to use images, fancy fonts, and found art to make:
 * plywood cutouts on the 4'x4' CNC router
 * sheet metal cutouts on the 4'x4' plasma torch
 * stencils and lithophanes on a 3D printer 
+* vector graphics for stencils and decals
 
 So... first we need to convert bitmap images into vector format files. 
 
@@ -11,13 +12,13 @@ So... first we need to convert bitmap images into vector format files.
 
 There are many ways to do this:
 
-* The free program [Inkscape](https://inkscape.org/about/overview/) has a tool called 'Potrace'
+* The free (and very powerful) vector image program [Inkscape](https://inkscape.org/about/overview/) has a tool called 'Potrace'
 
 * [Adobe Illustrator](https://www.adobe.com/products/illustrator.html) 
 
 * Free web-based 'vectorization' converters
 
-Anna has provided 2 bitmap images that we can use to figure out workflows for making the 'toolpath' files that the machines use to cut out or print the objects.
+Anna has provided 2 bitmap images that we can use to figure out workflows for making the 'toolpath' files that the plywood router and plasma torch machines use, to cut out or print the objects.
 
 ![](https://github.com/galejohn/ToolPath/blob/master/IMG_7136.JPG)
 
@@ -30,7 +31,20 @@ First, let's try one of the free web-based vectorization tools:
 
 ![](https://github.com/galejohn/ToolPath/blob/master/IMG_7137.svg)
 
-Because the original bitmap images have shades of grey, they are going to need some pre-processing so that the vectorization will be able to make clean silhouettes. We need to convert them so that each pixel is either pure black or pure white. 
+That works, but because the original bitmap images have shades of grey, the vector images are more complex than we really want for silhouettes. 
+
+We could do some pre-processing of the bitmap images, to convert them so that each pixel is either pure black or pure white. Or, especially since we want to learn to use Inkscape anyway, we can try it in Inkscape.
+
+Following the tutorial at:
+
+[how-to-trace-bitmaps-in-inkscape](https://www.norwegiancreations.com/2015/08/how-to-trace-bitmaps-in-inkscape/)
+
+we can adjust settings in the Path > Trace Bitmap tool to get a good-looking cutout. I used Mode > Single scan > Brightness cutoff Threshold=0.500, Colors=2 to get this:
+
+
+
+and then, to get just the outline, Object > Fill and Stroke with Fill off (click the X) and Stroke paint set to Flat color
+
 
 
 
