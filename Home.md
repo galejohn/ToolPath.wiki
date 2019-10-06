@@ -39,17 +39,20 @@ Following the tutorial at:
 
 [how-to-trace-bitmaps-in-inkscape](https://www.norwegiancreations.com/2015/08/how-to-trace-bitmaps-in-inkscape/)
 
-we can adjust settings in the Path > Trace Bitmap tool to get a good-looking cutout. I used Mode > Single scan > Brightness cutoff Threshold=0.500, Colors=2 to get this:
+we can adjust settings in the Path > Trace Bitmap tool to get a good-looking cutout. I used Mode > Single scan > Brightness cutoff Threshold=0.500, Colors=2 to get these:
 
 https://github.com/galejohn/ToolPath/blob/master/IMG_7136inkscape.svg
+
 https://github.com/galejohn/ToolPath/blob/master/IMG_7137inkscape.svg
 
 and then, to get just the outline, Object > Fill and Stroke with Fill off (click the X) and Stroke paint set to Flat color
+
 https://github.com/galejohn/ToolPath/blob/master/IMG_7136inkscapeoutline.svg
+
 https://github.com/galejohn/ToolPath/blob/master/IMG_7137inkscapeoutline.svg
 
 
-
+![](https://github.com/galejohn/ToolPath/blob/master/IMG_7136inkscapeoutline.svg)
 
 
 
