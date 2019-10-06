@@ -2,19 +2,19 @@ Welcome to the ToolPath wiki!
 
 We have art projects! We want to use images, fancy fonts, and found art to make: 
 * plywood cutouts on the 4'x4' CNC router
-* sheet metal cutouts on the 4'x4' plasma torch
+* sheet metal cutouts on the 4'x4' plasma torch cutter
 * stencils and lithophanes on a 3D printer 
-* vector graphics for stencils and decals
+* vector graphic files for stencils, decals, and posters
 
 So... first we need to convert bitmap images into vector format files. 
 
 [Wikipedia - Image Tracing](https://en.wikipedia.org/wiki/Image_tracing) describes what that means.
 
-There are many ways to do this:
+There are many ways to convert bitmap images to vector. SVG is the most popular vector file format, so let's standerdize on that for our vector files.
 
 * The free (and very powerful) vector image program [Inkscape](https://inkscape.org/about/overview/) has a tool called 'Potrace'
 
-* [Adobe Illustrator](https://www.adobe.com/products/illustrator.html) 
+* [Adobe Illustrator](https://www.adobe.com/products/illustrator.html) also has an automatic tracing tool.
 
 * Free web-based 'vectorization' converters
 
@@ -27,7 +27,11 @@ Anna has provided 2 bitmap images that we can use to figure out workflows for ma
 First, let's try one of the free web-based vectorization tools:
 [Autotracer.org](https://www.autotracer.org/)
 
+https://github.com/galejohn/ToolPath/blob/master/IMG_7136.svg
+
 ![](https://github.com/galejohn/ToolPath/blob/master/IMG_7136.svg)
+
+https://github.com/galejohn/ToolPath/blob/master/IMG_7137.svg
 
 ![](https://github.com/galejohn/ToolPath/blob/master/IMG_7137.svg)
 
@@ -39,7 +43,7 @@ Following the tutorial at:
 
 [how-to-trace-bitmaps-in-inkscape](https://www.norwegiancreations.com/2015/08/how-to-trace-bitmaps-in-inkscape/)
 
-we can adjust settings in the Path > Trace Bitmap tool to get a good-looking cutout. I used Mode > Single scan > Brightness cutoff Threshold=0.500, Colors=2 to get these:
+We can adjust settings in the Path > Trace Bitmap tool to get a good-looking cutout. I used Mode > Single scan > Brightness cutoff Threshold=0.500, Colors=2 to get these:
 
 https://github.com/galejohn/ToolPath/blob/master/IMG_7136inkscape.svg
 
@@ -49,7 +53,7 @@ https://github.com/galejohn/ToolPath/blob/master/IMG_7137inkscape.svg
 
 ![](https://github.com/galejohn/ToolPath/blob/master/IMG_7137inkscape.svg)
 
-and then, to get just the outline, Object > Fill and Stroke with Fill off (click the X) and Stroke paint set to Flat color
+and then, to get just the outline: Object > Fill and Stroke with Fill off (click the X) and Stroke paint set to Flat color
 
 https://github.com/galejohn/ToolPath/blob/master/IMG_7136inkscapeoutline.svg
 
@@ -59,8 +63,14 @@ https://github.com/galejohn/ToolPath/blob/master/IMG_7137inkscapeoutline.svg
 
 ![](https://github.com/galejohn/ToolPath/blob/master/IMG_7137inkscapeoutline.svg)
 
+Next, with good SVG vector image files, we can make toolpath files for the CNC router or the CNC plasma cutter.
 
-![](https://github.com/galejohn/ToolPath/blob/master/IMG_7136inkscapeoutline.svg)
+
+
+
+
+
+
 
 
 
