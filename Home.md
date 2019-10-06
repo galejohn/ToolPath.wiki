@@ -43,13 +43,21 @@ we can adjust settings in the Path > Trace Bitmap tool to get a good-looking cut
 
 https://github.com/galejohn/ToolPath/blob/master/IMG_7136inkscape.svg
 
+![](https://github.com/galejohn/ToolPath/blob/master/IMG_7136inkscape.svg)
+
 https://github.com/galejohn/ToolPath/blob/master/IMG_7137inkscape.svg
+
+![](https://github.com/galejohn/ToolPath/blob/master/IMG_7137inkscape.svg)
 
 and then, to get just the outline, Object > Fill and Stroke with Fill off (click the X) and Stroke paint set to Flat color
 
 https://github.com/galejohn/ToolPath/blob/master/IMG_7136inkscapeoutline.svg
 
+![](https://github.com/galejohn/ToolPath/blob/master/IMG_7136inkscapeoutline.svg)
+
 https://github.com/galejohn/ToolPath/blob/master/IMG_7137inkscapeoutline.svg
+
+![](https://github.com/galejohn/ToolPath/blob/master/IMG_7137inkscapeoutline.svg)
 
 
 ![](https://github.com/galejohn/ToolPath/blob/master/IMG_7136inkscapeoutline.svg)
