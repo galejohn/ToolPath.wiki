@@ -65,6 +65,10 @@ https://github.com/galejohn/ToolPath/blob/master/IMG_7137inkscapeoutline.svg
 
 Next, with good SVG vector image files, we can make toolpath files for the CNC router or the CNC plasma cutter.
 
+Almost all toolpath files nowadays use gcode, and Inkscape includes a plug-in to make gcode.
+
+[Intro-to-g-code](https://www.norwegiancreations.com/2015/08/an-intro-to-g-code-and-how-to-generate-it-using-inkscape/)
+
 
 
 
