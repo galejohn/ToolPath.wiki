@@ -69,6 +69,10 @@ Almost all toolpath files nowadays use gcode, and Inkscape includes a plug-in to
 
 [Intro-to-g-code](https://www.norwegiancreations.com/2015/08/an-intro-to-g-code-and-how-to-generate-it-using-inkscape/)
 
+We'll use Inkscape's g-code tool just to get the idea of how g-code works. As they say in the tutorial, it could be dangerous using the generated g-code in our router or plasma cutter, without checking it or pre-processing it. To actually cut our designs, I'll use professional software specifically made for the machines.
+
+ 
+
 
 
 
